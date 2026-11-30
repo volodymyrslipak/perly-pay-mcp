@@ -1,7 +1,6 @@
 /**
- * Checks a webhook's signature on this machine, the same scheme as the
- * SDKs (packages/sdk/src/webhooks.ts; webhooks.test.ts holds the two
- * together):
+ * Checks a webhook's signature on this machine, the same scheme as
+ * Perly Pay's SDKs:
  *
  *   Perly-Signature: t=<unix seconds>,v1=<hex HMAC-SHA256(secret, t + "." + rawBody)>
  *

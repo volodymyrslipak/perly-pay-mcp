@@ -1,9 +1,6 @@
 /*
- * GENERATED from Perly Pay's OpenAPI document (src/services/api/openapi.ts,
- * served at /api/v1/openapi.json) by packages/mcp/src/generate.ts. Do not edit.
- * After the API or src/curation.ts changes, regenerate:
- *
- *   npx vitest run packages/mcp/src/operations.drift.test.ts -u
+ * GENERATED from Perly Pay's OpenAPI document (https://pay.perly.io/api/v1/openapi.json)
+ * by src/generate.ts, with src/curation.ts choosing what is exposed. Do not edit.
  */
 import type { Operation } from "./generate.js";
 

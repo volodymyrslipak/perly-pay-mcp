@@ -4,9 +4,8 @@
  * path, its words, and ONE input schema — path parameters, query parameters
  * and the JSON body side by side, the shape a tool call carries.
  *
- * Pure: no app code, no network. `operations.drift.test.ts` runs it on the
- * document the API serves (built from the same zod schemas that validate
- * requests) and holds `operations.generated.ts` to the result.
+ * Pure: no network. Run on the document the API serves, its result is
+ * `operations.generated.ts`.
  */
 import { CURATION, toolName } from "./curation.js";
 
@@ -178,11 +177,8 @@ export function buildOperations(doc: Json): Operation[] {
 export function renderOperations(operations: readonly Operation[]): string {
   return [
     "/*",
-    " * GENERATED from Perly Pay's OpenAPI document (src/services/api/openapi.ts,",
-    " * served at /api/v1/openapi.json) by packages/mcp/src/generate.ts. Do not edit.",
-    " * After the API or src/curation.ts changes, regenerate:",
-    " *",
-    " *   npx vitest run packages/mcp/src/operations.drift.test.ts -u",
+    " * GENERATED from Perly Pay's OpenAPI document (https://pay.perly.io/api/v1/openapi.json)",
+    " * by src/generate.ts, with src/curation.ts choosing what is exposed. Do not edit.",
     " */",
     'import type { Operation } from "./generate.js";',
     "",

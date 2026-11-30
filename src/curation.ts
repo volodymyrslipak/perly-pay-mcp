@@ -1,9 +1,8 @@
 /**
  * Which of the API's operations an assistant gets as a tool, and on what
  * terms. Every operation in the OpenAPI document is named here, exposed or
- * left out with a reason: `operations.drift.test.ts` fails when the API
- * gains one this table does not decide on, so a new endpoint is a choice,
- * never an accident.
+ * left out with a reason: a release fails when the API gains one this table
+ * does not decide on, so a new endpoint is a choice, never an accident.
  *
  * The line it draws: an assistant may build and test a shop end to end with a
  * test key. With a live key the server only reads: every tool that writes
